@@ -80,44 +80,6 @@
     "Box_type": "normal"
   },
   {
-    "Box_id": "4.0",
-    "release_date": "2026/10/20",
-    "size": "亚克力部分约12*4.7cm",
-    "material": "亚克力、硅胶",
-    "retail_price": "30元/抽",
-    "type": "true",
-    "replicate": "false",
-    "Box_ImageUrl": "https://img.alicdn.com/imgextra/i2/2221386384051/O1CN01E7sEweFjVLF2vH2e_!!4611686018427380403-0-item_pic.jpg_q50.jpg",
-    "character1": {
-      "name": "祀",
-      "imageUrl": "https://bbs.hycdn.cn/image/common/20261014/4826366/6acf92a9b8edfebe3af524e0_56331367.png",
-      "hotcharacter": true,
-      "market_price": 0
-    },
-    "character2": {
-      "name": "明河",
-      "imageUrl": "",
-      "hotcharacter": true,
-      "market_price": 0
-    },
-    "character3": {
-      "name": "提弗洛斯",
-      "imageUrl": "https://bbs.hycdn.cn/image/common/20260902/221109/6a9772282e39b624e0143815_3eac6ad0.png",
-      "market_price": 0
-    },
-    "character4": {
-      "name": "大潘",
-      "imageUrl": "https://bbs.hycdn.cn/image/common/20260208/4826366/698771821acbba54e4b0e048_3eac6ad0.png",
-      "market_price": 0
-    },
-    "character5": {
-      "name": "卡契尔",
-      "imageUrl": "https://bbs.hycdn.cn/image/common/20260202/5246026/6980af993a151ae9156136ea_f1525633.png",
-      "market_price": 0
-    },
-    "Box_type": "whitelist"
-  },
-  {
     "Box_id": "管理员凭证2期",
     "release_date": "2026/3/16",
     "size": "亚克力部分约12*4.7cm",
@@ -320,8 +282,68 @@
     "Box_type": "normal"
   },
   {
+    "Box_id": "4.0",
+    "release_date": "2026/10/20",
+    "size": "亚克力部分约12*4.7cm",
+    "material": "亚克力、硅胶",
+    "retail_price": "30元/抽",
+    "type": "true",
+    "replicate": "false",
+    "Box_ImageUrl": "https://img.alicdn.com/imgextra/i2/2221386384051/O1CN01E7sEweFjVLF2vH2e_!!4611686018427380403-0-item_pic.jpg_q50.jpg",
+    "character1": {
+      "name": "祀",
+      "imageUrl": "https://bbs.hycdn.cn/image/common/20261014/4826366/6acf92a9b8edfebe3af524e0_56331367.png",
+      "hotcharacter": true,
+      "market_price": 0
+    },
+    "character2": {
+      "name": "明河",
+      "imageUrl": "",
+      "hotcharacter": true,
+      "market_price": 0
+    },
+    "character3": {
+      "name": "提弗洛斯",
+      "imageUrl": "https://bbs.hycdn.cn/image/common/20260902/221109/6a9772282e39b624e0143815_3eac6ad0.png",
+      "market_price": 0
+    },
+    "character4": {
+      "name": "大潘",
+      "imageUrl": "https://bbs.hycdn.cn/image/common/20260208/4826366/698771821acbba54e4b0e048_3eac6ad0.png",
+      "market_price": 0
+    },
+    "character5": {
+      "name": "卡契尔",
+      "imageUrl": "https://bbs.hycdn.cn/image/common/20260202/5246026/6980af993a151ae9156136ea_f1525633.png",
+      "market_price": 0
+    },
+    "Box_type": "whitelist"
+  },
+  {
+    "Box_id": "管理员凭证6期",
+    "release_date": "2026/11/27",
+    "size": "亚克力部分约12*4.7cm",
+    "material": "亚克力、硅胶",
+    "retail_price": "35元/款",
+    "type": "false",
+    "replicate": "false",
+    "Box_ImageUrl": "https://img.alicdn.com/imgextra/i4/2206829330678/O1CN01tCBcTOebhPH2vH2e_!!2206829330678.jpg_q50.jpg_.webp",
+    "Box_type": "normal",
+    "character1": {
+      "name": "管理员（男）",
+      "imageUrl": "https://bbs.hycdn.cn/image/2026/01/12/2641152/40da4202dc8dd5d4a943077b195f5f25.png",
+      "hotcharacter": true,
+      "market_price": 0
+    },
+    "character2": {
+      "name": "管理员（女）",
+      "imageUrl": "https://bbs.hycdn.cn/image/2026/01/12/2641152/837428a7e2fdc13972d45599675f53a4.png",
+      "market_price": 0
+    }
+  },
+  {
     "Box_id": "镌语留声SP",
-    "release_date": "",
+    "release_date": "2027/1/1",
     "size": "亚克力部分约12*4.7cm",
     "material": "亚克力、硅胶",
     "retail_price": "30元/抽",
@@ -356,28 +378,6 @@
     "character5": {
       "name": "陈千语",
       "imageUrl": "https://bbs.hycdn.cn/image/common/20260129/4826366/697b015c4973d8a1133f7876_6ad0f152.png",
-      "market_price": 0
-    }
-  },
-  {
-    "Box_id": "管理员凭证6期",
-    "release_date": "",
-    "size": "亚克力部分约12*4.7cm",
-    "material": "亚克力、硅胶",
-    "retail_price": "35元/款",
-    "type": "false",
-    "replicate": "false",
-    "Box_ImageUrl": "https://img.alicdn.com/imgextra/i4/2206829330678/O1CN01tCBcTOebhPH2vH2e_!!2206829330678.jpg_q50.jpg_.webp",
-    "Box_type": "normal",
-    "character1": {
-      "name": "管理员（男）",
-      "imageUrl": "https://bbs.hycdn.cn/image/2026/01/12/2641152/40da4202dc8dd5d4a943077b195f5f25.png",
-      "hotcharacter": true,
-      "market_price": 0
-    },
-    "character2": {
-      "name": "管理员（女）",
-      "imageUrl": "https://bbs.hycdn.cn/image/2026/01/12/2641152/837428a7e2fdc13972d45599675f53a4.png",
       "market_price": 0
     }
   }
